@@ -1,0 +1,12 @@
+{
+  "capitalGains": {
+    "stcg": {
+      "profits": 12800,
+      "losses": 4200
+    },
+    "ltcg": {
+      "profits": 21100,
+      "losses": 8400
+    }
+  }
+}

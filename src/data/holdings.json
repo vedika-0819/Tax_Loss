@@ -1,0 +1,32 @@
+[
+  {
+    "coin": "BTC",
+    "coinName": "Bitcoin",
+    "logo": "https://assets.coingecko.com/coins/images/1/small/bitcoin.png",
+    "currentPrice": 68250,
+    "totalHolding": 0.35,
+    "averageBuyPrice": 51000,
+    "stcg": { "balance": 23887.5, "gain": -1750 },
+    "ltcg": { "balance": 23887.5, "gain": 3675 }
+  },
+  {
+    "coin": "ETH",
+    "coinName": "Ethereum",
+    "logo": "https://assets.coingecko.com/coins/images/279/small/ethereum.png",
+    "currentPrice": 3400,
+    "totalHolding": 4.8,
+    "averageBuyPrice": 2900,
+    "stcg": { "balance": 2400, "gain": 600 },
+    "ltcg": { "balance": 2400, "gain": -200 }
+  },
+  {
+    "coin": "SOL",
+    "coinName": "Solana",
+    "logo": "https://assets.coingecko.com/coins/images/4128/small/solana.png",
+    "currentPrice": 176,
+    "totalHolding": 12,
+    "averageBuyPrice": 230,
+    "stcg": { "balance": 2112, "gain": -648 },
+    "ltcg": { "balance": 2112, "gain": 240 }
+  }
+]
